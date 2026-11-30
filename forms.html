@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .valid {
+    border: 2px solid green;
+}
+
+.invalid {
+    border: 2px solid red;
+}
+    </style>
+</head>
+<body>
+    
+<input type="text" id="name" placeholder="Enter Name">
+<button onclick="checkName()">Check Name</button>
+
+<p id="result"></p>
+
+<script>
+function checkName() {
+
+    let name = document.getElementById("name").value;
+
+    let pattern = /^[A-Za-z]+$/;
+
+    //   let password = document.getElementById("pass").value;
+
+    // let pattern = /^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,}$/;
+    if (pattern.test(name)) {
+
+        result.innerHTML = "Valid Name";
+
+    
+
+    }
+    else {
+
+        result.innerHTML = "Invalid Name";
+
+        
+
+    }
+}
+// Space character
+// var pattern = /\s/;
+// console.log(pattern.test("Maria Aslam"));
+
+// Space ke ilawa koi character
+// var pattern = /\S/;
+// console.log(pattern.test("Maria"));
+
+// Letters, numbers, underscore
+// var pattern = /\w/;
+// console.log(pattern.test("Maria123"));
+
+// Letters, numbers, underscore ke ilawa
+// var pattern = /\W/;
+// console.log(pattern.test("Maria@"));
+</script>
+
+</body>
+</html>

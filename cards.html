@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card {
+    width: 250px;
+    padding: 30px;
+    background: lightblue;
+    text-align: center;
+    border-radius: 15px;
+
+    /* animation: floating 2s ease-in-out infinite alternate; */
+    animation-name: floating;
+    animation-duration: 2s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: 5;
+    /* animation-iteration-count: infinite; */
+    animation-direction: alternate;
+}
+
+@keyframes floating {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-30px);
+    }
+}
+
+/* ease = start slow, middle fast, end slow.
+
+
+
+linear = same speed throughout.
+
+
+
+ease-in = start slow, phir fast.
+
+
+
+ease-out = start fast, phir slow.
+
+
+
+ease-in-out = start slow, middle fast, end slow. */
+    </style>
+</head>
+<body>
+    <div class="card">
+    <h2>Welcome Students</h2>
+    <p>Learn HTML and CSS</p>
+</div>
+</body>
+</html>

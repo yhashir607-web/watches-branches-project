@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Regex Validation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playwrite+AU+SA+Guides&display=swap" rel="stylesheet">
+<style>
+
+</style>
+</head>
+
+<body>
+<div class="container">
+    <input type="text" placeholder="enter your first name" id="name">
+    <button onclick="GetName()">Click here</button>
+    <h2 id="result"></h2>
+</div>
+<!-- <div class="container">
+<h1>work</h1>
+    <input type="text" id="name" placeholder="Enter Name">
+
+    <button onclick="checkName()">Check Name</button>
+
+    <p id="result"></p>
+</div> -->
+    <!-- <script>
+
+        function checkName() {
+
+            let name = document.getElementById("name").value;
+
+                let pattern = /^[A-Za-z]{3,8}$/; 
+
+            let input = document.getElementById("name");
+
+            if (pattern.test(name)) {
+
+                document.getElementById("result").innerHTML = "Valid Name";
+
+                input.style.border = "2px solid green";
+
+            }
+            else {
+
+                document.getElementById("result").innerHTML = "Invalid Name";
+
+                input.style.border = "2px solid red";
+
+            }
+
+        }
+
+    </script> -->
+<script>
+    function GetName(){
+        let name= document.getElementById("name").value;
+          let input = document.getElementById("name");
+        let pattern=/^[A-Za-z]{3,8}$/
+        if(pattern.test(name)){
+            document.getElementById("result").innerHTML="valid Name";
+            input.style.border="2px solid green";
+        }else{
+            document.getElementById("result").innerHTML="Invalid Name";
+            input.style.border="2px solid red";
+        }
+    }
+</script>
+</body>
+</html>

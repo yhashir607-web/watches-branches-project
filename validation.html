@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Regex Form Validation</title>
+
+    <style>
+        input {
+            padding: 10px;
+            margin: 10px;
+            border: 2px solid gray;
+            outline: none;
+        }
+
+        .valid {
+            border: 2px solid green;
+        }
+
+        .invalid {
+            border: 2px solid red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form>
+        <input type="text" id="name" placeholder="Enter Name">
+        <br>
+
+        <input type="text" id="email" placeholder="Enter Email">
+        <br>
+
+        <input type="text" id="phone" placeholder="Enter Phone">
+        <br>
+
+        <input type="password" id="password" placeholder="Enter Password">
+    </form>
+
+    <script>
+
+        let namePattern = /^[A-Za-z ]{3,20}$/;
+        let emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+        let phonePattern = /^[0-9]{11}$/;
+        let passwordPattern = /^[A-Za-z0-9@#$]{6,12}$/;
+
+        function validate(input, pattern) {
+
+            if (pattern.test(input.value)) {
+                input.className = "valid";
+            }
+            else {
+                input.className = "invalid";
+            }
+
+        }
+
+        document.getElementById("name").addEventListener("input", function() {
+            validate(this, namePattern);
+        });
+
+        document.getElementById("email").addEventListener("input", function() {
+            validate(this, emailPattern);
+        });
+
+        document.getElementById("phone").addEventListener("input", function() {
+            validate(this, phonePattern);
+        });
+
+        document.getElementById("password").addEventListener("input", function() {
+            validate(this, passwordPattern);
+        });
+
+    </script>
+
+</body>
+</html>

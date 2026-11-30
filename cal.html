@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+
+<body>
+   <div class="container mt-5">
+    <div class="card">
+        <div class="card-body">
+            <h1>calculator</h1>
+    <label for="">First Number</label>
+    <input type="number" id="a" placeholder="enter the first number" class="form-control">
+
+    <label for="">Second Number</label>
+    <input type="number" id="b" placeholder="enter the second number" class="form-control">
+
+   
+    <button onclick="addition()" class="btn btn-primary">Add</button>
+    <button onclick="subtraction()"  class="btn btn-success">Sub</button>
+    <button onclick="multiply()"  class="btn btn-warning">Multiply</button>
+    <button onclick="division()"  class="btn btn-danger">Division</button>
+      <h2 id="result"></h2>
+</div>
+</div>
+  </div>
+
+    <script>
+        function addition() {
+            var x = Number(document.getElementById("a").value);
+            var y = Number(document.getElementById("b").value);
+            document.getElementById("result").innerHTML = x + y;
+        }
+
+        function Subtraction(){
+            var x = Number(document.getElementById("a").value);
+            var y=Number(document.getElementById("b").value);
+            document.getElementById("result").innerHTML=x-y;
+        }
+
+        function multiply(){
+            var x= Number(document.getElementById("a").value);
+            var y = Number(document.getElementById("b").value);
+            document.getElementById("result").innerHTML=x*y;
+        }
+             function division(){
+            var x= Number(document.getElementById("a").value);
+            var y = Number(document.getElementById("b").value);
+            document.getElementById("result").innerHTML=x*y;
+        }
+
+
+
+    </script>
+
+</body>
+
+</html>

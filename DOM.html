@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1 id="heading">Hello Students!</h1>
+
+<button onclick="changeText()">Click Me</button>
+<h1 id="text">Hello World!</h1>
+
+<button onclick="changeColor()">Change Color</button>
+
+<button onclick="changeBg()">Change Background</button>
+
+<p id="para">This is my paragraph.</p>
+
+<button onclick="hideText()">Hide</button>
+<button onclick="showText()">Show</button>
+<script>
+
+function changeText() {
+
+    document.getElementById("heading").innerHTML = "Welcome to JavaScript!";
+
+}
+function changeColor() {
+    document.getElementById("text").style.color = "red";
+}
+function changeBg() {
+    document.body.style.backgroundColor = "lightblue";
+}
+
+function hideText() {
+    document.getElementById("para").style.display = "none";
+}
+
+function showText() {
+    document.getElementById("para").style.display = "block";
+}
+</script>
+
+</body>
+</html>

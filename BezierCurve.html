@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bezier Curve Animation</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: purple;
+            margin: 50px;
+
+            transition: transform 2s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+        }
+
+        .box:hover {
+            transform: translateX(300px);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Bezier Curve</h1>
+
+    <p>Mouse ko box par le kar jayein</p>
+
+    <div class="box"></div>
+
+</body>
+</html>
